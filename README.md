@@ -1,5 +1,7 @@
 # Contra Force - Classic Side-Scrolling Shooter
 
+![Contra Force Gameplay](contra.png)
+
 A faithful recreation of the classic **Contra** arcade game, rebuilt from scratch using Pygame. This is a tribute to one of the most iconic run-and-gun action games of the 80s, bringing the intense side-scrolling shooter experience to modern systems.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
